@@ -30,4 +30,5 @@ button:hover {
     background: white;
     padding: 20px;
     border-radius: 10px;
+    display: none; /* tout est caché par défaut */
 }

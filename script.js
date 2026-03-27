@@ -8,7 +8,7 @@ function openLesson(lessonId) {
     document.getElementById(lessonId).style.display = "block";
 }
 
-// Afficher la première leçon automatiquement
+// Afficher la première leçon automatiquement au chargement
 window.onload = function() {
     openLesson('lesson1');
 };

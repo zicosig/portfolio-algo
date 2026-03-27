@@ -11,43 +11,48 @@
 
 <div class="tabs">
     <button onclick="openLesson('lesson1')">Leçon 1</button>
-  
+    <button onclick="openLesson('lesson2')">Leçon 2</button>
+    <button onclick="openLesson('lesson3')">Leçon 3</button>
+    <button onclick="openLesson('lesson4')">Leçon 4</button>
+    <button onclick="openLesson('lesson5')">Leçon 5</button>
+    <button onclick="openLesson('lesson6')">Leçon 6</button>
+    <button onclick="openLesson('lesson7')">Leçon 7</button>
+    <button onclick="openLesson('lesson8')">Leçon 8</button>
+    <button onclick="openLesson('lesson9')">Leçon 9</button>
+    <button onclick="openLesson('lesson10')">Leçon 10</button>
+    <button onclick="openLesson('bilan')">Bilan Final</button>
 </div>
 
-<div id="lesson1" class="content">
-    <h2>Leçon 1 : Introduction & Big O</h2>
+<!-- Génération des leçons avec canevas prêt à remplir -->
+<script>
+const lecons = 10;
+for(let i=1;i<=lecons;i++){
+    document.write(`
+    <div id="lesson${i}" class="content">
+        <h2>Leçon ${i} : Titre à compléter</h2>
+        <h3>1. Journal d’apprentissage réflexif</h3>
+        <p>À remplir : ce que j’ai appris, mes réussites, mes difficultés, mes ressentis...</p>
+        <h3>2. Synthèse des concepts clés</h3>
+        <p>À remplir : résumé clair des notions principales...</p>
+        <h3>3. Application pratique</h3>
+        <p>À remplir : comment appliquer ces notions dans un projet réel...</p>
+        <h3>4. Auto-évaluation</h3>
+        <p><b>Maîtrise :</b> .............................................</p>
+        <p><b>À améliorer :</b> .............................................</p>
+        <p><b>Stratégie :</b> .............................................</p>
+    </div>
+    `);
+}
+</script>
 
-    <h3>1. Journal d’apprentissage réflexif</h3>
-    <p>
-        Cette semaine, j’ai découvert la notion de complexité algorithmique et la notation Big O.
-        Au début, j’avais du mal à comprendre la différence entre O(n) et O(log n),
-        mais avec les exercices, j’ai commencé à mieux visualiser leur comportement.
-    </p>
-
-    <h3>2. Synthèse des concepts clés</h3>
-    <p>
-        La notation Big O permet de mesurer la performance d’un algorithme.
-        Par exemple, O(n²) est moins efficace que O(n log n).
-    </p>
-
-    <h3>3. Application pratique</h3>
-    <p>
-        Dans mon projet de gestion de données, j’ai compris que choisir un bon algorithme de tri
-        peut améliorer fortement la vitesse du programme.
-    </p>
-
-    <h3>4. Auto-évaluation</h3>
-    <p><b>Maîtrise :</b> Compréhension de Big O</p>
-    <p><b>À améliorer :</b> Analyse de complexité</p>
-    <p><b>Stratégie :</b> Faire plus d’exercices</p>
+<!-- Bilan final -->
+<div id="bilan" class="content">
+    <h2>🔎 Bilan final</h2>
+    <p>1. Ce que j’ai le plus appris : .............................................</p>
+    <p>2. Les compétences que je peux réutiliser ailleurs : .............................................</p>
+    <p>3. Mon plus grand défi : .............................................</p>
+    <p>4. Mes prochaines étapes d’apprentissage : .............................................</p>
 </div>
-
-
-<h2>🔎 Bilan final</h2>
-<p>1. Ce que j’ai appris : .............................................</p>
-<p>2. Compétences réutilisables : .............................................</p>
-<p>3. Mon plus grand défi : .............................................</p>
-<p>4. Prochaines étapes : .............................................</p>
 
 <script src="script.js"></script>
 </body>
